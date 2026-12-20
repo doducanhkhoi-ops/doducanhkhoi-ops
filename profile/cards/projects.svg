@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="48" viewBox="0 0 1280 48" role="img" aria-label="Selected Work">
+<style>@font-face{font-family:Display;font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAAUMABAAAAAACjQAAASxAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGjAbgiAcVgZgP1NUQVQcAGwRCAqHDIV9CxwAATYCJAM0BCAFhBAHIAwHG3cIyC4GnLKMB2H1ZHDquJrfpCFeLY3ga+2z38wc7ewdKwqgBSzPqFJRYcWO0CK4CPkrCo2LZ6Gi9iDPmhSHZEWmVJZI61W4B+grvaQf4OKE/94LLqF4XRMu0wB1yAP8r8rR/gfwhz3P/YwXUdYka9AUz8QKSopI3Gygs9Go8L+jiDA4uwMamN4yvOoQdoCXElgAtOgXWsHlFxE9EMiOCp/eSgKNJaoINqqNnRB2juSnIEyBX4R41sHmz0HQCykZBP4EqOQ8EZ7CErMJlEbd1yzoZhK4bgnpJ7C/k19IfRKSihds9K0RFMEsQ1fJtSUOxKE0SCbBMaKofpkMSRDZIlYB2C2BiO53kZDl4fdG8ZzHRYKKIyzXhBcu2j0HClVJM4JeEJMeYirYsU4cg6rJBl0+fNrmA+AzLMD35feWchXJyQDkEQDxMxcBLCAUI4aZoorSFZebR6IEcn6QUDmLyNHHTIgglCzQoYfDBAqL/4MAkG4z/heCn5xy3EF77LLD9hD6sYToghAOhsE0MEosB4g7AKDULRKS5BnY/WsjsuPDkmaHlomw8En9VOQmvx9Bqus+bHMAWXnZX5fnB76VgQCb9PlAoxy8fh/d9BCun7hXm+uj6697vdgwNoSNWNlBdBgd7MBUP57Zuessm/R6wXVWC2IvsrsOaJ3FQPcuJWLCWppoPnq7NwdybP6qerq7jwRoPzStSe7a8dTbjx2qcBgT11SPYJ1daDcKsVml9rzr3t5ugQmr+uoBhmkePoU0/PA5ImyiRgVWpesYhhFR/4drl1jUoBo3J81PUnUo1BpNY1l6nDT+tU8Zbq+oNUkkzX2T5Xo9Vym3GTLnZxZHB4rwYEnK7Q2H/Zrw8YoWi1QiHeFrYeXohfkGdyTpfka6I/XuBeSFZ1Y+0sZD+Wq5ZjlDhBFyhmvWauyVrd1rp+Lw55MFhdKsHFUlWpmjlGYXts4wU4nnWrvsVRC1La6mVoaIIFoZZ1Nr2TdyZAh7kZZFpuoqsm14G2FAjYRFgrdbjKihnYCi1dM4zppCzK0Mheu043gzYyzkEk2qxgbi/XDFa2NP0Z2mfxXyxtp6WSPoLrcx8sz57TMz3/+7cDfyHj7DRahaPd8ipy0RFjnDN+v1U9bH9tFci84hsRA6VGe7Jf5RgO4xjZEnm3NanHiVtz4NxCs2VOauHFm5n9u/bWRbVFqKbQRSqBHKfpHWulO2Kg8GCCT+Nbo+jYS3fJvT/Bt+7Mna6V14qy14G9qe8Dr6JRA8b2/+X4J8yhJA6KcdzrdgWBAgHYfcLoGMmKAyyy2Qil0GuhF744hQs/533TPTMDMQDDtIbC9Rf5fLEgadIBRlCN/hJxaEDU4KkhHvBdlm/ZOlXNBnmpTfb42Qbw1aHOHg4eLG60Aj2ThosCg8B844I2srxe/hMMlDjjLBrpsDi+NBmZKhSpkKwxJsvWZqBs19g9o3u0ybQGJbz8rgJjM44RmbFSi0hdjyYJUKy5+hE4AcA/fsIGTQGMmGr5eZxnOjVh7MUNDjSTwap0m5ci6e0uQ0qzLciDKpnNNHXu9BmjKObKsfwzZV4uZGV1TK9UOFhEC3pyp6bg8Jrp1oKwA=) format('woff2')}
+text{white-space:pre}
+.a{animation-duration:8s;animation-iteration-count:infinite;animation-timing-function:ease-in-out;transform-box:fill-box;transform-origin:center}
+.pulse{animation-name:pulse}.wave{animation-name:wave}.glow{animation-name:glow}.streakHi{animation-name:streakHi}.eqBar{animation-name:eqBar}.radar{animation-name:radar}.spec{animation-name:spec}
+@keyframes pulse{0%,100%{opacity:.6;transform:scale(.92)}20%,42%{opacity:1;transform:scale(1.14)}}
+@keyframes wave{0%,100%{opacity:.42;transform:scaleY(.72)}18%,42%{opacity:1;transform:scaleY(1.12)}}
+@keyframes eqBar{0%,100%{opacity:.38;transform:scaleY(.75)}14%,48%{opacity:1;transform:scaleY(1.06)}}
+@keyframes radar{0%,100%{opacity:.48;transform:scale(.84)}16%,34%{opacity:1;transform:scale(1.14)}}
+@keyframes spec{0%,100%{opacity:.42;transform:scaleY(.45)}22%,40%{opacity:1;transform:scaleY(1.35)}}
+@keyframes glow{0%,100%{opacity:.52;transform:scale(.95)}18%,38%{opacity:1;transform:scale(1.08)}}
+@keyframes streakHi{0%,100%{opacity:.28;transform:scale(.92)}14%,44%{opacity:1;transform:scale(1.18)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+
+<text x="8" y="33" font-family="Display,system-ui,sans-serif" font-size="22" font-weight="600" fill="#F5F5F7" text-anchor="start" letter-spacing="-0.4">Selected Work</text>
+<rect x="1040" y="19" width="12" height="12" rx="3" fill="#00D8FF" class="a pulse" style="animation-delay:0s"/>
+<rect x="1059" y="19" width="12" height="12" rx="3" fill="#FF3B7F" class="a pulse" style="animation-delay:0.22s"/>
+<rect x="1078" y="19" width="12" height="12" rx="3" fill="#F5C451" class="a pulse" style="animation-delay:0.44s"/>
+<rect x="1097" y="19" width="12" height="12" rx="3" fill="#00D8FF" class="a pulse" style="animation-delay:0.66s"/>
+<rect x="1116" y="19" width="12" height="12" rx="3" fill="#FF3B7F" class="a pulse" style="animation-delay:0.88s"/>
+<rect x="1135" y="19" width="12" height="12" rx="3" fill="#F5C451" class="a pulse" style="animation-delay:1.1s"/>
+<rect x="1154" y="19" width="12" height="12" rx="3" fill="#00D8FF" class="a pulse" style="animation-delay:1.32s"/>
+<rect x="1173" y="19" width="12" height="12" rx="3" fill="#FF3B7F" class="a pulse" style="animation-delay:1.54s"/>
+<rect x="1192" y="19" width="12" height="12" rx="3" fill="#F5C451" class="a pulse" style="animation-delay:1.76s"/>
+<rect x="1211" y="19" width="12" height="12" rx="3" fill="#00D8FF" class="a pulse" style="animation-delay:1.98s"/>
+<rect x="1230" y="19" width="12" height="12" rx="3" fill="#FF3B7F" class="a pulse" style="animation-delay:2.2s"/>
+<rect x="1249" y="19" width="12" height="12" rx="3" fill="#F5C451" class="a pulse" style="animation-delay:2.42s"/>
+</svg>

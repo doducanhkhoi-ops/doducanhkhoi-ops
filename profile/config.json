@@ -1,0 +1,84 @@
+{
+  "username": "doducanhkhoi-ops",
+  "handle": "valkinnnontheGIT",
+  "name": "Do Duc Anh Khoi",
+  "role": "Business Analytics & Data-Driven Commercial Systems",
+  "bio": "Analyzing sales performance, optimizing omnichannel operations, and building automated business tools, backed by 2 years of university leadership.",
+  "location": "Viet Nam",
+  "targetRole": "Sales Data Analyst",
+  "primaryFocus": "Sales BI · Omnichannel Ops",
+  "focusPillars": [
+    {
+      "title": "Sales & Diagnostic BI",
+      "detail": "Olist e-commerce SLA, freight & handover analytics",
+      "accent": "cyan"
+    },
+    {
+      "title": "Commercial Full-Stack",
+      "detail": "astrix-web 3D studio, PayOS/VietQR & order flows",
+      "accent": "pink"
+    },
+    {
+      "title": "Operations Automation",
+      "detail": "TEDxFTUBooking & Google Workspace mail-merge",
+      "accent": "cyan"
+    },
+    {
+      "title": "University Leadership",
+      "detail": "2 years leading teams, sales KPIs & execution",
+      "accent": "gold"
+    }
+  ],
+  "stack": [
+    "Python",
+    "TypeScript",
+    "JavaScript",
+    "PostgreSQL",
+    "SQL",
+    "Power BI",
+    "Next.js",
+    "React",
+    "Node.js",
+    "Three.js",
+    "Tailwind CSS",
+    "Supabase",
+    "Google Apps Script",
+    "PowerShell",
+    "Docker",
+    "Git"
+  ],
+  "projects": [
+    {
+      "name": "astrix-web",
+      "url": "https://github.com/doducanhkhoi-ops/astrix-web",
+      "description": "3D jewelry storefront & interactive charm studio with PayOS/VietQR checkout and HMAC admin portal.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "Three.js", "Supabase"]
+    },
+    {
+      "name": "Olist-Analysis-AI-Agent-Assitance",
+      "url": "https://github.com/doducanhkhoi-ops/Olist-Analysis-AI-Agent-Assitance",
+      "description": "Diagnostic analytics engine, Power BI models & interactive HTML cockpits for Olist e-commerce.",
+      "language": "Python",
+      "tags": ["Power BI", "SLA", "BI Cockpit"]
+    },
+    {
+      "name": "TEDxFTUBooking-main",
+      "url": "https://github.com/doducanhkhoi-ops/TEDxFTUBooking-main",
+      "description": "Full-stack event ticketing and seat-booking platform built for TEDxFTU operations.",
+      "language": "TypeScript",
+      "tags": ["React", "Express", "Drizzle"]
+    },
+    {
+      "name": "Mail-sending-automation",
+      "url": "https://github.com/doducanhkhoi-ops/Mail-sending-automation",
+      "description": "Cloud mail-merge engine on Google Sheets & Gmail with draft sync, cooldowns & quota tracking.",
+      "language": "JavaScript",
+      "tags": ["Apps Script", "Gmail", "Batching"]
+    }
+  ],
+  "links": [
+    { "key": "github", "label": "GitHub", "url": "https://github.com/doducanhkhoi-ops" },
+    { "key": "email", "label": "Email", "url": "mailto:doducanhkhoi.bec@gmail.com" }
+  ]
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="632" height="76" viewBox="0 0 632 76" role="img" aria-label="Email">
+<style>@font-face{font-family:Display;font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAAOgABAAAAAAB6AAAANFAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbgTQcWgZgP1NUQVQcAEwRCAqDLIJtCxQAATYCJAMiBCAFhBAHIAwHGzkGyI7RY0diSfIkx3jWkLVMPPz/2v/2uTNP5yEqCc9mHiGpJWgeGj+ilgiF/hfpN0Tn58fZG9X1J53sWSVdhds5SgqNU6dqxtLpY2mAAxbgiITSMXUNsIKsBRixlp56tW0N5WLd5xusKrXNxhjoHkXGHhISe4gcErJP/8QCLUAIFSEQQqBppCjY2XNLaoB5eIfXDkw5lKVAHNrjtgMZgZBL6kJdMhMeu1UhqBiHhKqQZHIVNSEtcK4n5InEJVJdfoosHLUSq1cWI6CWdjeYTRw+1m0lNqBDdXMImTwNSOsRSFeVA4vmjK2iYkQfJw83dxGAV+awZY//X8lPhmQoYG4Coj09A4bCCaEu0BOAdHyf0YsBkJChJ5wfAm8G0FSXJHN0MrGVJQyygstn5Xg5UPapUhMicPQuoAG6AzWcAK6jL9ATgJDKUgD2idaYIh/dyotKJy3zvmuu3t9jzjw80Io4s029esqtG715oF27A6eLQvPqekTz1synumsPmGheXXT6eVEp8iIrFLcvInkt7eHlRIXUzM6sj1+esW1g9syGU1tz+ln4+9KcZ+tH5iwqbcq1oiPw1WnKKklEbnRURHatKL6XL/+eHBXmNYnmy9fJMjrtHS3bfK6qvVJyI8B22/JwiloT8zPiqZelHwL+v8JnnmewoMM1nXO4Hx2XqcZ0jT/JYUVyTWlSvidd/arUFsVL3Z0KS1oG/omCQ5HoUCCcGLEJ5EdPB6TRyKiqFrayG2Aa8Dm91TCBxPy2/n/tXVK+1XHZV/hyZ3i/+r6xq/xQNnGPcG9QlUDwX7LZL4f6z/WAIMHq2TnYmjRyUyZlVEyLigVZvUJgwtshIwwaVvNaDg/7zCTU7YUTeQPvtDM1zDCnJp09UDNzNY3nvlrRX4ZSNQX9qkEL6+iYGBh5VXPq1E0nn5uDl46HRQnFtO0YOjYmWRysetTRcfMwcbBDooSJuCPPwkuWp1hyNlwFNvCx6uSGpyEeR2yOwNkcnELcfiFKxMwhNQus6zs5UXHA5kQ3mMvk04KRY/MCokjc6OXkkSRcOAMTNzifLmG6OdiE07NycDPpZGfRCW310rEL5/ncqmVoKOGIXXnHJM2PorzQlt8AAA==) format('woff2')}
+text{white-space:pre}
+.a{animation-duration:8s;animation-iteration-count:infinite;animation-timing-function:ease-in-out;transform-box:fill-box;transform-origin:center}
+.pulse{animation-name:pulse}.wave{animation-name:wave}.glow{animation-name:glow}.streakHi{animation-name:streakHi}.eqBar{animation-name:eqBar}.radar{animation-name:radar}.spec{animation-name:spec}
+@keyframes pulse{0%,100%{opacity:.6;transform:scale(.92)}20%,42%{opacity:1;transform:scale(1.14)}}
+@keyframes wave{0%,100%{opacity:.42;transform:scaleY(.72)}18%,42%{opacity:1;transform:scaleY(1.12)}}
+@keyframes eqBar{0%,100%{opacity:.38;transform:scaleY(.75)}14%,48%{opacity:1;transform:scaleY(1.06)}}
+@keyframes radar{0%,100%{opacity:.48;transform:scale(.84)}16%,34%{opacity:1;transform:scale(1.14)}}
+@keyframes spec{0%,100%{opacity:.42;transform:scaleY(.45)}22%,40%{opacity:1;transform:scaleY(1.35)}}
+@keyframes glow{0%,100%{opacity:.52;transform:scale(.95)}18%,38%{opacity:1;transform:scale(1.08)}}
+@keyframes streakHi{0%,100%{opacity:.28;transform:scale(.92)}14%,44%{opacity:1;transform:scale(1.18)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="topEdge_632_76" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#384259"/><stop offset="22%" stop-color="#232938"/><stop offset="100%" stop-color="#232938"/></linearGradient>
+
+</defs>
+<rect x="0.5" y="0.5" width="631" height="75" rx="16" fill="#12151C" stroke="url(#topEdge_632_76)" stroke-width="1"/>
+<g class="a pulse" style="animation-delay:0.8s"><svg x="274.75" y="27" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FF3B7F" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M3 7l9 7 9-7"/></svg></g>
+<text x="306.75" y="44" font-family="Display,system-ui,sans-serif" font-size="17" font-weight="600" fill="#F5F5F7" text-anchor="start">Email</text>
+</svg>

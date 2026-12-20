@@ -1,0 +1,19 @@
+{
+  "name": "doducanhkhoi-ops",
+  "version": "1.0.0",
+  "description": "Minimal dark editorial SVG GitHub profile generator for Do Duc Anh Khoi",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "preview": "node preview.mjs"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.2.8",
+    "@fontsource/space-grotesk": "^5.2.10",
+    "jetbrains-mono": "1.0.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="632" height="76" viewBox="0 0 632 76" role="img" aria-label="GitHub">
+<style>@font-face{font-family:Display;font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAARcABAAAAAACNwAAAQAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGjYbgWAcgQwGYD9TVEFUHABMEQgKhGSEAgsYAAE2AiQDLAQgBYQQByAMBxtQB8g+DPBkE95LjCUmmOLIjLRi7kZKaZnJjvr0WP/HjYf4Oak389NuN2mXCDyTQ1B4RA4AhD5FqIk1qfWH+Xs77EVkKWDpvxE6qjT6TGr1mRRtpsedIRe3DycBdk08Cxxya5cEUo4gMK49SnoytUhQozuUwc0gAYhz6LABByzpYhtvOmAZuRk6cE5dPTw8Gg96uh70QlFF++lUSRVgF/tp9KCBPJKqQU82MroD2A26rf9zAjOAPrpCXwi1UIl4WypCETq6Qq2WArU5MlluKqtpAdcrGJLBVQWtQFymdBnsEQiV1JOeVku7WOOqHja6AO0ZJ2wBQldIRaWjJ4SeQNFRSXRKRItAgsBk9VWYR0FTh/a2bI2xQRMpsnwCi0NN1eHguEGoKrd7mLzCMRh4X1EIEVwRIIQ0j61KT9DWUX5+pZY6E1uVqZqZA02rcrJlB9iQD/t0sHOYOAaZEQWGdCDolp0APraVWd7/P9W9FtHhYPEMxO/5PmawOqp9xwCQtzEssgCQKBjDCm9jbQNQ60lpGxzHbCVbYwDhdl0RGEQJ0apBA8YBNd7GL5gAjGnokLwXXW6PXODs5+rl62w92gubf/tB8cCPzSPfU8cDb73VD3/H/d83j/wYUccg66hffP+p6TQ5KE1Vl342RxcZ6hzavPLRayclG7n/u+/a2PZAV+bg4W+iGBoTkFbn/U1jGkdpYvPXPZsbLvG74w8/WjzwUS72Adz/vhOo1apHk73e+kEVKigZ7z6Z3Vmdnp6bRdWgffx/J7Oqpavhov5Qb01NaWOB8/25+QNyqYfm+6HN74/M844dcVdb4B0P4qCsKt3Fo1B7MPoehyd/SzsqK1drcG9gvo7O6iXyGhuqHWsa6vPzmuprHKubGsBmxexKZ44/sGu8sdz/uCfBRD/YDNnYnpnWkxevh+Wcr6usvvrXVjd7vPxKGFwS9pQ8zZ6RA85sv2Xcak9Tjiumh6zC6yAG/NVyHjiga0gT4/buxzrgi/zMB2PW5JnDd+X3u+V8mvIn/Poq+zNHtMu8XT5FV4LgCTvKX4D66SMY2zflIcdyy5pctTmnoDJsrItnk5OBUmBx+nU2thdXk1mgcYiNfawFACgSPedYiWooPvd7zAsb3PDSMG/yii262ivM65ikgNu1hvNFgz6OonAYLKSZCkOglNMpEIpBUMMlp2hGkWjxIgoRqY2lM3DlsnCZUqWb+nDkZStTLXtosAmbYRJh9M7dwvn2cF5yOHYxhWqEjsOZ0u1guJYcSNU9sLlBAXkz0bG8kAlhKRsPh4sf8DCIypAlTRoGB2GZcKkICkkamti8nIORCbCuqinisjTG5LIpmGgCK4bctlZR/WAp0WatHwMA) format('woff2')}
+text{white-space:pre}
+.a{animation-duration:8s;animation-iteration-count:infinite;animation-timing-function:ease-in-out;transform-box:fill-box;transform-origin:center}
+.pulse{animation-name:pulse}.wave{animation-name:wave}.glow{animation-name:glow}.streakHi{animation-name:streakHi}.eqBar{animation-name:eqBar}.radar{animation-name:radar}.spec{animation-name:spec}
+@keyframes pulse{0%,100%{opacity:.6;transform:scale(.92)}20%,42%{opacity:1;transform:scale(1.14)}}
+@keyframes wave{0%,100%{opacity:.42;transform:scaleY(.72)}18%,42%{opacity:1;transform:scaleY(1.12)}}
+@keyframes eqBar{0%,100%{opacity:.38;transform:scaleY(.75)}14%,48%{opacity:1;transform:scaleY(1.06)}}
+@keyframes radar{0%,100%{opacity:.48;transform:scale(.84)}16%,34%{opacity:1;transform:scale(1.14)}}
+@keyframes spec{0%,100%{opacity:.42;transform:scaleY(.45)}22%,40%{opacity:1;transform:scaleY(1.35)}}
+@keyframes glow{0%,100%{opacity:.52;transform:scale(.95)}18%,38%{opacity:1;transform:scale(1.08)}}
+@keyframes streakHi{0%,100%{opacity:.28;transform:scale(.92)}14%,44%{opacity:1;transform:scale(1.18)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="topEdge_632_76" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#384259"/><stop offset="22%" stop-color="#232938"/><stop offset="100%" stop-color="#232938"/></linearGradient>
+
+</defs>
+<rect x="0.5" y="0.5" width="631" height="75" rx="16" fill="#12151C" stroke="url(#topEdge_632_76)" stroke-width="1"/>
+<g class="a pulse" style="animation-delay:0s"><svg x="269.5" y="27" width="22" height="22" viewBox="0 0 24 24" fill="#00D8FF"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></g>
+<text x="301.5" y="44" font-family="Display,system-ui,sans-serif" font-size="17" font-weight="600" fill="#F5F5F7" text-anchor="start">GitHub</text>
+</svg>
