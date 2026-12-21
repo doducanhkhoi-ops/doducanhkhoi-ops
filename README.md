@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<img src="profile/cards/stats.svg" width="49.4%" alt="Activity Overview: 168 Commits, 10 Repos, 7 Stars, 0 PRs, 0 Issues">
-<img src="profile/cards/languages.svg" width="49.4%" alt="Languages: TypeScript 60%, Python 15%, HTML 13%, JavaScript 8%, PowerShell 2%, Other 2%">
+<img src="profile/cards/stats.svg" width="49.4%" alt="Activity Overview: 171 Commits, 11 Repos, 7 Stars, 0 PRs, 0 Issues">
+<img src="profile/cards/languages.svg" width="49.4%" alt="Languages: TypeScript 56%, Python 16%, HTML 14%, JavaScript 8%, PowerShell 3%, Other 3%">
 </p>
 
 <p align="center">
-<img src="profile/cards/streak.svg" width="100%" alt="183 contributions, longest streak 6 days">
+<img src="profile/cards/streak.svg" width="100%" alt="187 contributions, longest streak 6 days">
 </p>
 
 <p align="center">
