@@ -436,6 +436,7 @@ text{white-space:pre}
 <rect x="1225.6" y="140" width="16" height="16" rx="3.5" fill="#181D27"/>
 <rect x="1225.6" y="161" width="16" height="16" rx="3.5" fill="#181D27"/>
 <rect x="1225.6" y="182" width="16" height="16" rx="3.5" fill="#181D27"/>
+<rect x="1225.6" y="203" width="16" height="16" rx="3.5" fill="#181D27"/>
 <g clip-path="url(#streakScanClip)"><g class="sonarSweep"><rect x="-10" y="94" width="34" height="152" rx="4" fill="url(#scanTrail)"/><rect x="23" y="94" width="2.5" height="152" rx="1.25" fill="#00D8FF"/></g></g>
 <text x="40" y="268" font-family="Sans,system-ui,sans-serif" font-size="12.5" font-weight="400" fill="#5F677A" text-anchor="start">Scanner lights up active days by intensity · Rose cells mark the longest streak</text>
 <text x="1062" y="268" font-family="Sans,system-ui,sans-serif" font-size="12" font-weight="400" fill="#5F677A" text-anchor="start">Less</text>
